@@ -1070,7 +1070,7 @@ dependencies = [
 [[package]]
 name = "craft-cfb"
 version = "0.1.0"
-source = "git+https://github.com/YouLop009/craft-libs?rev=05699a352e407765b78861d291dfda8318e25ff4#05699a352e407765b78861d291dfda8318e25ff4"
+source = "git+https://github.com/YouLop009/craft-libs?rev=11d0de364a78c31aab45f1bcba7f20e139f509d4#11d0de364a78c31aab45f1bcba7f20e139f509d4"
 
 [[package]]
 name = "craft-cfb"
@@ -1088,7 +1088,7 @@ dependencies = [
 [[package]]
 name = "craft-codepage"
 version = "0.1.0"
-source = "git+https://github.com/YouLop009/craft-libs?rev=05699a352e407765b78861d291dfda8318e25ff4#05699a352e407765b78861d291dfda8318e25ff4"
+source = "git+https://github.com/YouLop009/craft-libs?rev=11d0de364a78c31aab45f1bcba7f20e139f509d4#11d0de364a78c31aab45f1bcba7f20e139f509d4"
 
 [[package]]
 name = "craft-codepage"
@@ -1378,7 +1378,7 @@ dependencies = [
 [[package]]
 name = "craft-sheet"
 version = "0.1.0"
-source = "git+https://github.com/YouLop009/craft-libs?rev=05699a352e407765b78861d291dfda8318e25ff4#05699a352e407765b78861d291dfda8318e25ff4"
+source = "git+https://github.com/YouLop009/craft-libs?rev=11d0de364a78c31aab45f1bcba7f20e139f509d4#11d0de364a78c31aab45f1bcba7f20e139f509d4"
 
 [[package]]
 name = "craft-sheet"
@@ -1685,11 +1685,11 @@ dependencies = [
 [[package]]
 name = "craft-xls"
 version = "0.1.0"
-source = "git+https://github.com/YouLop009/craft-libs?rev=05699a352e407765b78861d291dfda8318e25ff4#05699a352e407765b78861d291dfda8318e25ff4"
+source = "git+https://github.com/YouLop009/craft-libs?rev=11d0de364a78c31aab45f1bcba7f20e139f509d4#11d0de364a78c31aab45f1bcba7f20e139f509d4"
 dependencies = [
- "craft-cfb 0.1.0 (git+https://github.com/YouLop009/craft-libs?rev=05699a352e407765b78861d291dfda8318e25ff4)",
- "craft-codepage 0.1.0 (git+https://github.com/YouLop009/craft-libs?rev=05699a352e407765b78861d291dfda8318e25ff4)",
- "craft-sheet 0.1.0 (git+https://github.com/YouLop009/craft-libs?rev=05699a352e407765b78861d291dfda8318e25ff4)",
+ "craft-cfb 0.1.0 (git+https://github.com/YouLop009/craft-libs?rev=11d0de364a78c31aab45f1bcba7f20e139f509d4)",
+ "craft-codepage 0.1.0 (git+https://github.com/YouLop009/craft-libs?rev=11d0de364a78c31aab45f1bcba7f20e139f509d4)",
+ "craft-sheet 0.1.0 (git+https://github.com/YouLop009/craft-libs?rev=11d0de364a78c31aab45f1bcba7f20e139f509d4)",
  "md-5",
  "miniz_oxide 0.9.1",
  "sha1 0.10.7",
