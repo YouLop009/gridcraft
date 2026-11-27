@@ -1070,6 +1070,11 @@ dependencies = [
 [[package]]
 name = "craft-cfb"
 version = "0.1.0"
+source = "git+https://github.com/YouLop009/craft-libs?rev=05699a352e407765b78861d291dfda8318e25ff4#05699a352e407765b78861d291dfda8318e25ff4"
+
+[[package]]
+name = "craft-cfb"
+version = "0.1.0"
 source = "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21"
 
 [[package]]
@@ -1079,6 +1084,11 @@ source = "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259e
 dependencies = [
  "egui",
 ]
+
+[[package]]
+name = "craft-codepage"
+version = "0.1.0"
+source = "git+https://github.com/YouLop009/craft-libs?rev=05699a352e407765b78861d291dfda8318e25ff4#05699a352e407765b78861d291dfda8318e25ff4"
 
 [[package]]
 name = "craft-codepage"
@@ -1240,7 +1250,7 @@ version = "0.1.0"
 source = "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21"
 dependencies = [
  "craft-odf",
- "craft-sheet",
+ "craft-sheet 0.1.0 (git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21)",
  "craft-xml",
  "thiserror 2.0.21",
 ]
@@ -1252,7 +1262,7 @@ source = "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259e
 dependencies = [
  "aes",
  "base64 0.23.1",
- "craft-cfb",
+ "craft-cfb 0.1.0 (git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21)",
  "craft-xml",
  "getrandom 0.3.4",
  "hmac",
@@ -1368,6 +1378,11 @@ dependencies = [
 [[package]]
 name = "craft-sheet"
 version = "0.1.0"
+source = "git+https://github.com/YouLop009/craft-libs?rev=05699a352e407765b78861d291dfda8318e25ff4#05699a352e407765b78861d291dfda8318e25ff4"
+
+[[package]]
+name = "craft-sheet"
+version = "0.1.0"
 source = "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21"
 
 [[package]]
@@ -1455,7 +1470,7 @@ source = "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259e
 dependencies = [
  "accesskit",
  "craft-behavior",
- "craft-codepage",
+ "craft-codepage 0.1.0 (git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21)",
  "craft-font-catalog",
  "craft-fonts-build",
  "craft-host",
@@ -1670,10 +1685,11 @@ dependencies = [
 [[package]]
 name = "craft-xls"
 version = "0.1.0"
-source = "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21"
+source = "git+https://github.com/YouLop009/craft-libs?rev=05699a352e407765b78861d291dfda8318e25ff4#05699a352e407765b78861d291dfda8318e25ff4"
 dependencies = [
- "craft-cfb",
- "craft-sheet",
+ "craft-cfb 0.1.0 (git+https://github.com/YouLop009/craft-libs?rev=05699a352e407765b78861d291dfda8318e25ff4)",
+ "craft-codepage 0.1.0 (git+https://github.com/YouLop009/craft-libs?rev=05699a352e407765b78861d291dfda8318e25ff4)",
+ "craft-sheet 0.1.0 (git+https://github.com/YouLop009/craft-libs?rev=05699a352e407765b78861d291dfda8318e25ff4)",
  "md-5",
  "miniz_oxide 0.9.1",
  "sha1 0.10.7",
@@ -1687,7 +1703,7 @@ source = "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259e
 dependencies = [
  "craft-drawingml",
  "craft-opc",
- "craft-sheet",
+ "craft-sheet 0.1.0 (git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21)",
  "craft-xml",
  "thiserror 2.0.21",
 ]
@@ -3077,7 +3093,7 @@ dependencies = [
 name = "gridcraft-xlsx"
 version = "0.19.1"
 dependencies = [
- "craft-cfb",
+ "craft-cfb 0.1.0 (git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21)",
  "craft-csv",
  "craft-drawingml",
  "craft-math",

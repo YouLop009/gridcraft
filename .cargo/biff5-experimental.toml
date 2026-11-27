@@ -1,0 +1,3 @@
+# Only for the experimental build. The upstream PR waits for a merged craft-libs revision.
+[patch."https://github.com/storytold/craft-libs"]
+craft-xls = { git = "https://github.com/YouLop009/craft-libs", rev = "05699a352e407765b78861d291dfda8318e25ff4" }
