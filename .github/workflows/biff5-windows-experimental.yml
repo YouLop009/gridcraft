@@ -1,7 +1,7 @@
-name: BIFF5 Windows experimental
+name: Universal Excel Binary Windows experimental (BIFF5 fix)
 on:
   push:
-    branches: [experimental/biff5-windows]
+    branches: [experimental/universal-excel-binary]
   workflow_dispatch:
 permissions:
   contents: read
@@ -17,6 +17,17 @@ jobs:
       - uses: actions/checkout@v7.0.1
       - name: Install Rust
         run: rustup toolchain install 1.95.0 --profile minimal
+      - name: Checkout patched craft-libs for regression tests
+        uses: actions/checkout@v7.0.1
+        with:
+          repository: YouLop009/craft-libs
+          ref: 11d0de364a78c31aab45f1bcba7f20e139f509d4
+          path: craft-libs-tests
+      - name: Test patched XLS reader
+        working-directory: craft-libs-tests
+        run: cargo +1.95.0 test --locked -p craft-xls
+      - name: Test GridCraft spreadsheet import
+        run: cargo +1.95.0 --config .cargo/biff5-experimental.toml test --locked -p gridcraft-xlsx --lib
       - name: Build experimental desktop and CLI
         run: cargo +1.95.0 --config .cargo/biff5-experimental.toml build --locked --release -p gridcraft -p gridcraft-cli
       - name: Package and hash
@@ -29,15 +40,15 @@ jobs:
           Copy-Item packaging/BIFF5-EXPERIMENTAL.md portable/README.md
           $commit = git rev-parse HEAD
           $commit | Out-File portable/COMMIT.txt -Encoding utf8
-          Compress-Archive portable/* GridCraft-BIFF5-Experimental-Windows-x64.zip
-          $hash = (Get-FileHash GridCraft-BIFF5-Experimental-Windows-x64.zip -Algorithm SHA256).Hash.ToLower()
-          "$hash  GridCraft-BIFF5-Experimental-Windows-x64.zip" | Out-File SHA256SUMS.txt -Encoding ascii
+          Compress-Archive portable/* GridCraft-BIFF5-Fix2-Windows-x64.zip
+          $hash = (Get-FileHash GridCraft-BIFF5-Fix2-Windows-x64.zip -Algorithm SHA256).Hash.ToLower()
+          "$hash  GridCraft-BIFF5-Fix2-Windows-x64.zip" | Out-File SHA256SUMS.txt -Encoding ascii
           Get-Content SHA256SUMS.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: GridCraft-BIFF5-Experimental-Windows-x64
+          name: GridCraft-BIFF5-Fix2-Windows-x64
           path: |
-            GridCraft-BIFF5-Experimental-Windows-x64.zip
+            GridCraft-BIFF5-Fix2-Windows-x64.zip
             SHA256SUMS.txt
           if-no-files-found: error
           retention-days: 30
